@@ -1,7 +1,7 @@
 import express from "express"
-import db from "./src/db/sequelize.js"
-import appRouter from "./src/routes/app.router.js"
-import errorHandler from "./src/middlewares/errorHandler.js"
+import db from "./db/sequelize.js"
+import appRouter from "./routes/app.router.js"
+import errorHandler from "./middlewares/errorHandler.js"
 
 const startServer = async () => {
     const app = express()
@@ -13,7 +13,7 @@ const startServer = async () => {
      app.use(errorHandler)
 
     await db.sequelize.sync({alter: true})
-    console.log("The tables are synchronized with the database")
+    console.log("notFound.js")
 
 
 
